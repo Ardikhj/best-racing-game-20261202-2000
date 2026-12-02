@@ -1,0 +1,42 @@
+/* Sunset Ridge Grand Prix — page chrome only. The game itself draws
+   everything on the canvas, so this file just centres it on a dark page. */
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: #0c0e14;
+  color: #e8e4d8;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+.stage {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 12px;
+}
+
+#game {
+  width: min(1280px, 96vw);
+  height: auto;
+  aspect-ratio: 16 / 9;
+  border-radius: 10px;
+  box-shadow: 0 12px 48px rgba(0, 0, 0, 0.6);
+  background: #1c2b1a;
+  cursor: pointer;
+}
+
+.hint {
+  margin: 0;
+  font-size: 14px;
+  color: #9a958a;
+  text-align: center;
+}
